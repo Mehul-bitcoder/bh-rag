@@ -1,0 +1,154 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.chatgpt-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f6f7fb;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.chatgpt-header {
+  background: #222c36;
+  color: #fff;
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.chatgpt-chat-window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem 0.5rem 1rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.chatgpt-message {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.chatgpt-message.user {
+  align-items: flex-end;
+}
+
+.chatgpt-bubble {
+  max-width: 70vw;
+  padding: 0.9rem 1.2rem;
+  border-radius: 1.2rem;
+  background: #fff;
+  color: #222c36;
+  font-size: 1.08rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 0.3rem;
+}
+
+.chatgpt-message.user .chatgpt-bubble {
+  background: #d1e7ff;
+  color: #0a2540;
+}
+
+.chatgpt-input-row {
+  display: flex;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-top: 1px solid #e3e3e3;
+}
+
+.chatgpt-input {
+  flex: 1;
+  padding: 0.8rem 1.1rem;
+  border-radius: 1.2rem;
+  border: 1px solid #cfd8dc;
+  font-size: 1.1rem;
+  outline: none;
+  margin-right: 1rem;
+  background: #f6f7fb;
+}
+
+.chatgpt-send {
+  background: #222c36;
+  color: #fff;
+  border: none;
+  border-radius: 1.2rem;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chatgpt-send:hover {
+  background: #0a2540;
+}
+
+.product-suggestions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  padding: 1rem 1.2rem;
+  min-width: 180px;
+  max-width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.product-title {
+  font-weight: 600;
+  font-size: 1.08rem;
+  margin-bottom: 0.3rem;
+}
+
+.product-price {
+  color: #0a2540;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}

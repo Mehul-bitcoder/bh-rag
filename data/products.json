@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "name": "Phone A",
+        "category": "Smartphone",
+        "price": 28000,
+        "ram": "8GB",
+        "camera": "64MP",
+        "features": [
+            "Good for reels",
+            "4K video",
+            "Fast charging"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Phone B",
+        "category": "Smartphone",
+        "price": 32000,
+        "ram": "12GB",
+        "camera": "108MP",
+        "features": [
+            "Pro camera",
+            "Long battery",
+            "5G"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Home Theatre X",
+        "category": "Home Theatre",
+        "price": 70000,
+        "features": [
+            "Dolby Atmos",
+            "Wireless",
+            "4K passthrough"
+        ]
+    }
+]

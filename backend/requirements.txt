@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+llama-index
+langchain
+pydantic
+httpx
+python-dotenv 
