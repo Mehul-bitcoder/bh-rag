@@ -168,6 +168,6 @@ npm start
 | Set .env       | `cp ../config/.env.example .env`                 |
 | Add data       | Place files in `backend/data_sources/`           |
 | Build index    | `python build_index.py`                          |
-| Start backend  | `uvicorn main:app --reload`                      |
+| Start backend  | `uvicorn backend.main:app --reload`              |
 | Frontend deps  | `npm install` (in `frontend/`)                   |
 | Start frontend | `npm start` (in `frontend/`)                     |
