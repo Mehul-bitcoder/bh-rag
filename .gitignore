@@ -17,6 +17,9 @@ instance/
 # LlamaIndex storage
 backend/storage/
 
+# Data sources (raw data)
+backend/data_sources/
+
 # Environment variables
 .env
 backend/.env

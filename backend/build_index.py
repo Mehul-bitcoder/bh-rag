@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
-from llama_index.core import SimpleDirectoryReader, VectorStoreIndex
+from llama_index.core import SimpleDirectoryReader
+from llama_index.core import VectorStoreIndex
 
 data_dir = Path(__file__).parent / "data_sources"
 index_dir = Path(__file__).parent / "storage"

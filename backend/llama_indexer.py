@@ -1,4 +1,4 @@
-from llama_index import SimpleDirectoryReader, VectorStoreIndex, Document
+from llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Document
 from typing import List, Dict
 
 class ProductIndexer:

@@ -3,6 +3,9 @@ uvicorn
 openai
 llama-index
 langchain
+langchain_community
 pydantic
 httpx
-python-dotenv 
+python-dotenv
+langgraph
+langchain-openai
